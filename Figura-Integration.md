@@ -6,3 +6,5 @@ if icarus then
     icarus:setWingsVisible(false)
 end
 ```
+
+Alternatively, you can access the wings individually using `vanilla_model.ICARUS_LEFT_WING` and `vanilla_model.ICARUS_RIGHT_WING`.
